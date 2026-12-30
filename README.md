@@ -193,7 +193,7 @@ Cruise-Revenue-Forecasting/
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/Pranali-2027/Cruise-Revenue-Forecasting.git
 cd Cruise-Revenue-Forecasting
 ```
 
