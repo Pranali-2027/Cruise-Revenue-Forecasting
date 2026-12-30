@@ -1,0 +1,4 @@
+Model,MAE,RMSE,R2
+Baseline - 7 Day Lag,9875.94,12147.33,0.2557
+Random Forest,7407.22,9536.64,0.5413
+XGBoost,7118.28,9153.76,0.5774
